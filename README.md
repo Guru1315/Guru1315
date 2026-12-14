@@ -1,6 +1,5 @@
 <div align="center">
 
-<a href="https://www.gurucharan.me/Guru-Charan-Resume.pdf"><img src="https://img.shields.io/badge/Résumé-Download-C9935E?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Download résumé"/></a>
 <a href="https://www.linkedin.com/in/guru-charan-m-436b26435"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
 <a href="mailto:gurumurugan291@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
@@ -114,7 +113,6 @@
 | [Resume Screening System](https://github.com/Guru1315/AI_Resume_screening_system) | Ranks résumés against a job description with skill matching (BERT, TF-IDF) |
 | [Saveetha Foodie Bot](https://github.com/Guru1315/AI-Chatbot_Saveetha_Foodie_bot) | Campus chatbot for food spots, prices and places |
 | [Matchday Arena](https://github.com/Guru1315/Arena-Match-Booking-Site) | 3D stadium seat booking in the browser (Three.js, WebGL) |
-| [My portfolio](https://github.com/Guru1315/Gurus-Portfolio) | The source of [gurucharan.me](https://www.gurucharan.me) |
 
 ## 📫 Let's talk
 
