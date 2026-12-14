@@ -1,6 +1,5 @@
 <div align="center">
 
-<a href="https://www.gurucharan.me"><img src="https://img.shields.io/badge/Portfolio-gurucharan.me-8C2A3C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio: gurucharan.me"/></a>
 <a href="https://www.gurucharan.me/Guru-Charan-Resume.pdf"><img src="https://img.shields.io/badge/Résumé-Download-C9935E?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Download résumé"/></a>
 <a href="https://www.linkedin.com/in/guru-charan-m-436b26435"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
 <a href="mailto:gurumurugan291@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
