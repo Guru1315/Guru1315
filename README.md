@@ -117,7 +117,7 @@
 ## 📫 Let's talk
 
 I'm open to **AI engineering and ML engineering** roles, internships and collaborations.
-[Portfolio](https://www.gurucharan.me) · [Résumé](https://www.gurucharan.me/Guru-Charan-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/guru-charan-m-436b26435) · [gurumurugan291@gmail.com](mailto:gurumurugan291@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/guru-charan-m-436b26435) · [gurumurugan291@gmail.com](mailto:gurumurugan291@gmail.com)
 
 <div align="center">
 <br/>
