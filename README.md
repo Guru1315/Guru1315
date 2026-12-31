@@ -1,123 +1,143 @@
 <div align="center">
 
-<a href="https://www.linkedin.com/in/guru-charan-m-436b26435"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-<a href="mailto:gurumurugan291@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="assets/3d/hero.webp" width="100%" alt="Guru Charan in big 3D letters. Five coloured doors open and close behind them, and a small white robot waves."/>
+
+### AI engineer · ML engineer · 3D web builder
+
+<i>Build it. Break it. Ship it.</i>
+
+<a href="https://www.linkedin.com/in/guru-charan-m-436b26435"><img src="assets/3d/btn-linkedin.webp" width="170" alt="LinkedIn"/></a>
+<a href="mailto:gurumurugan291@gmail.com"><img src="assets/3d/btn-email.webp" width="170" alt="Email me"/></a>
 
 </div>
 
+## 🤖 AI projects
+
+The same little robot does a different job in each one. Tap a picture to open the code.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Guru1315/AI-Chatbot_Saveetha_Foodie_bot"><img src="assets/3d/foodie.webp" width="100%" alt="The robot in a chef's hat beside a steaming pot of biriyani"/></a>
+<b><a href="https://github.com/Guru1315/AI-Chatbot_Saveetha_Foodie_bot">Saveetha Foodie Bot</a></b><br/>
+Ask where to eat near campus. It knows the dishes, prices and landmarks students recommend.<br/>
+<sub>Gemini · Python · Streamlit</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Guru1315/Jarvis"><img src="assets/3d/jarvis.webp" width="100%" alt="The robot works at a laptop inside glowing rings, with cards for PDF, voice, mail and sheet"/></a>
+<b><a href="https://github.com/Guru1315/Jarvis">JARVIS</a></b><br/>
+A personal assistant that runs on your own computer. Type or talk to it, and ask about your PDFs.<br/>
+<sub>FastAPI · Ollama · Qwen3</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Guru1315/AI-Personal-Agent"><img src="assets/3d/planner.webp" width="100%" alt="The robot stands by a wall calendar as its days get ticked off"/></a>
+<b><a href="https://github.com/Guru1315/AI-Personal-Agent">AI Personal Agent (PlanAI)</a></b><br/>
+Tell it a goal and it plans your days around your free hours. Miss one, and it reschedules.<br/>
+<sub>Gemini · JavaScript · <a href="https://guru-personal-planner.netlify.app/">try it live</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Guru1315/AI_Resume_screening_system"><img src="assets/3d/resume.webp" width="100%" alt="The robot ranks three résumés on a podium"/></a>
+<b><a href="https://github.com/Guru1315/AI_Resume_screening_system">AI Resume Screening System</a></b><br/>
+Ranks résumés against a job description and shows which skills match and which are missing.<br/>
+<sub>Sentence-BERT · TF-IDF · NLTK</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Guru1315/AI_Image_Caption_Generator"><img src="assets/3d/caption.webp" width="100%" alt="The robot points a camera at a photo of a cat, which gets a caption"/></a>
+<b><a href="https://github.com/Guru1315/AI_Image_Caption_Generator">AI Image Caption Generator</a></b><br/>
+Upload a photo to get a written caption, with the objects in it found and boxed.<br/>
+<sub>BLIP · DETR · Hugging Face</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Guru1315/AI-Health-Agent"><img src="assets/3d/health.webp" width="100%" alt="The robot lifts a dumbbell next to a beating heart and a bowl of fruit"/></a>
+<b><a href="https://github.com/Guru1315/AI-Health-Agent">AI Health Planner</a></b><br/>
+A diet agent and a fitness agent turn your profile into a day of meals and a workout.<br/>
+<sub>Gemini · Agno · built from an open-source example</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Guru1315/AI-Voice-Customer-Support"><img src="assets/3d/voice.webp" width="100%" alt="The robot wears a headset beside a speech bubble of moving sound bars"/></a>
+<b><a href="https://github.com/Guru1315/AI-Voice-Customer-Support">AI Voice Customer Support</a></b><br/>
+Reads a documentation site, then answers in text and in a spoken voice, with its sources.<br/>
+<sub>OpenAI Agents SDK · Qdrant · built from an open-source example</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Guru1315/AI-Fraud-Investigation"><img src="assets/3d/fraud.webp" width="100%" alt="The robot in a detective cap checks a house with a magnifying glass"/></a>
+<b><a href="https://github.com/Guru1315/AI-Fraud-Investigation">AI Fraud Investigator</a></b><br/>
+Compares childcare licences with public records and Street View, and flags what doesn't match.<br/>
+<sub>Agno · OpenRouter · demo of the open-source Surelock Homes</sub>
+</td>
+</tr>
+</table>
+
+**More AI builds**
+
+- **[MindLab AI](https://github.com/Guru1315/mindlab-ai):** answers from your own sources with clickable citations, plus quizzes, mind maps and audio. [Try it live](https://mindlab-ai-psi.vercel.app)
+- **[DocuMind AI](https://github.com/Guru1315/Rag-Based-Project):** a RAG app for chatting with your documents, written with Next.js, pgvector and Gemini.
+- **[Develop Team](https://github.com/Guru1315/Develop-Team):** product manager, architect, developer and tester agents that turn a request into a spec, code and a test report.
+- **[Handwriting Recognition](https://github.com/Guru1315/CodeAlpha_HandwrittenCharacterRecognition):** a CNN that reads handwritten digits with 99.3% accuracy on MNIST, and a second model that reads whole strings of them.
+- **[Spam Mail Detector](https://github.com/Guru1315/Spam-detection_Using_ML):** a Naive Bayes model that runs in your browser. [Try it live](https://guru-postmark.netlify.app/)
+
+## 📊 Machine learning
+
+I'm working through the classic algorithms, one real dataset at a time. There are [11 so far](https://github.com/Guru1315/Daily-Learning-of-ML-Algorithms-/branches), and each has its own notebook.
+
+| Project | Model | Result |
+|:--|:--|:--|
+| [Breast-cancer diagnosis](https://github.com/Guru1315/Daily-Learning-of-ML-Algorithms-/tree/KNN) | k-nearest neighbours | **0.97** AUC |
+| [Income above $50K](https://github.com/Guru1315/Daily-Learning-of-ML-Algorithms-/tree/Gradient_Boosting) | Gradient boosting | **0.92** AUC |
+| [Wine types from 5 components](https://github.com/Guru1315/Daily-Learning-of-ML-Algorithms-/tree/PCA) | PCA + classifier | **97.8%** accuracy |
+| [Handwritten digits](https://github.com/Guru1315/Daily-Learning-of-ML-Algorithms-/tree/Naive_Bayes) | PCA + naive Bayes | **94.9%** accuracy |
+| [Customer churn](https://github.com/Guru1315/Daily-Learning-of-ML-Algorithms-/tree/Random_Forest) | Random forest, tuned | **0.85** AUC |
+| [Insurance cost](https://github.com/Guru1315/Daily-Learning-of-ML-Algorithms-/tree/Linear_Regression) | Linear regression | **0.87** R² |
+
+## ✨ 3D websites
+
+Concept sites I designed and built. Tap a laptop to open one.
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://guru-perfume-ad-site.vercel.app"><img src="assets/3d/site-perfume.webp" width="100%" alt="Écorce Parfums on a 3D laptop"/><br/><b>Écorce Parfums</b></a></td>
+<td width="33%" align="center"><a href="https://guru-lays-site.vercel.app"><img src="assets/3d/site-lays.webp" width="100%" alt="Lay's Crunch Lab on a 3D laptop"/><br/><b>Crunch Lab</b></a></td>
+<td width="33%" align="center"><a href="https://arena-match-booking.vercel.app"><img src="assets/3d/site-arena.webp" width="100%" alt="Matchday Arena on a 3D laptop"/><br/><b>Matchday Arena</b></a></td>
+</tr>
+<tr>
+<td width="33%" align="center"><a href="https://movade-travel.vercel.app"><img src="assets/3d/site-movade.webp" width="100%" alt="Movade travel site on a 3D laptop"/><br/><b>Movade</b></a></td>
+<td width="33%" align="center"><a href="https://guru-voyage-booking.vercel.app/"><img src="assets/3d/site-navis.webp" width="100%" alt="NAVIS cruise site on a 3D laptop"/><br/><b>NAVIS</b></a></td>
+<td width="33%" align="center"><a href="https://guru-lipstick-ad-site.vercel.app/"><img src="assets/3d/site-roselle.webp" width="100%" alt="Roselle Lip Lab on a 3D laptop"/><br/><b>Roselle Lip Lab</b></a></td>
+</tr>
+</table>
+
+## 🛠️ Toolbox
+
+<p><img src="assets/3d/keyboard.webp" width="100%" alt="A 3D keyboard whose keys are Guru's tools, listed below, pressed one after another in a wave"/></p>
+
+- **AI:** agentic AI, RAG, LLMOps, fine-tuning, LangChain, LangGraph, OpenAI Agents SDK, Claude Agent SDK, MCP, Gemini, Hugging Face, Ollama
+- **Machine learning:** Python, PyTorch, Keras, scikit-learn, XGBoost, pandas, NumPy
+- **Web and 3D:** HTML, JavaScript, TypeScript, React, Next.js, Node.js, Three.js, GSAP, Tailwind CSS, Blender, Higgsfield
+- **Backend and more:** FastAPI, Supabase, PostgreSQL, MongoDB, SQL, Docker, Kubernetes, n8n, Flowise, C++, Rust, Git, Excel
+
+## 📈 My year on GitHub, in 3D
+
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg"/>
+  <img src="profile-3d-contrib/profile-season-animate.svg" width="100%" alt="A 3D chart of Guru's GitHub contributions over the past year, updated daily"/>
+</picture></p>
+
 ## 👋 About me
 
-- 🤖 **AI Engineer · ML Engineer**: I build RAG apps, multi-agent AI systems and machine-learning models, then ship them in interfaces people enjoy.
-- 🎓 B.Tech in Artificial Intelligence at **Saveetha University (SIMATS)**, Chennai.
-- 🧪 Recently an **AI intern at Incode Vision**, building Gemini-powered chatbots with prompt engineering.
-- 🎨 I also design and build immersive 3D web experiences, so the AI I build looks as good as it works.
-- 🏏 Cricketer (batsman) since 2012: calm under pressure.
-- 💡 *Build it. Break it. Ship it.*
+<p><img src="assets/3d/about.webp" width="100%" alt="The robot in a graduation cap bats a cricket ball past a desk with books, a laptop and a cup of coffee"/></p>
 
-## 🧠 What I build
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 📚 RAG & LLM apps
-- **[DocuMind AI](https://github.com/Guru1315/Rag-Based-Project)**: chat with your own documents; every answer grounded and cited, and honest when the answer isn't there. *Next.js · pgvector · Gemini*
-- **[Voice Support Agent](https://github.com/Guru1315/AI-Voice-Customer-Support)**: crawls any docs site and answers in text **and natural speech**, with sources. *OpenAI Agents SDK · Qdrant · TTS*
-- **MindLab AI**: source-grounded research with clickable citations, study guides, quizzes and audio overviews.
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 AI agents
-- **Develop Team**: PM, architect, developer and tester agents turn a feature request into spec, code and tests; a supervisor loops fixes until it passes. *Flowise · n8n · Supabase*
-- **[Fraud Investigator](https://github.com/Guru1315/AI-Fraud-Investigation)**: cross-checks public records, Street View and listings, and flags anomalies.
-- **[AI Health Planner](https://github.com/Guru1315/AI-Health-Agent)**: dietitian + trainer agents write personal meal and workout plans. *Gemini · Agno*
-- **[AI Personal Agent](https://github.com/Guru1315/AI-Personal-Agent)**: organises tasks and automates everyday work.
-
-</td>
-</tr>
-</table>
-
-### 📊 Machine learning: [11 algorithms, each on a real dataset](https://github.com/Guru1315/DAILY_PROJECTS_OF_ML-ALGORITHMS)
-
-| Result | Project | Model |
-|:--:|:--|:--|
-| **0.97** ROC-AUC | Breast-cancer diagnosis | k-NN built from scratch |
-| **0.92** ROC-AUC | Income > $50K | Gradient boosting / XGBoost |
-| **97.8%** accuracy | Wine cultivars from 5 of 13 features | PCA + classifier |
-| **94.9%** accuracy | Handwritten digits | Naive Bayes + PCA |
-| **0.87** R² | Insurance cost | Linear regression |
-| **0.85** ROC-AUC | Customer churn | Random forest, bagged by hand |
-
-### ✨ Immersive web: 3D & motion
-
-<table>
-<tr>
-<td align="center" width="25%"><a href="https://guru-perfume-ad-site.vercel.app"><img src="assets/work-perfume.jpg" alt="Écorce Parfums site"/><br/><b>Écorce Parfums</b></a><br/><sub>3D bottles orbit a fragrance wheel</sub></td>
-<td align="center" width="25%"><a href="https://guru-lays-site.vercel.app"><img src="assets/work-lays.jpg" alt="Lay's Crunch Lab site"/><br/><b>Lay's Crunch Lab</b></a><br/><sub>a 3D chip bag turns as you scroll</sub></td>
-<td align="center" width="25%"><a href="https://movade-travel.vercel.app"><img src="assets/work-movade.jpg" alt="Movade travel site"/><br/><b>Movade</b></a><br/><sub>a misty rainforest travel site</sub></td>
-<td align="center" width="25%"><a href="https://arena-match-booking.vercel.app"><img src="assets/work-arena.jpg" alt="Matchday Arena 3D stadium"/><br/><b>Matchday Arena</b></a><br/><sub>book 1 of 43,924 seats in 3D</sub></td>
-</tr>
-</table>
-
-## 🛠️ Skills
-
-**AI & LLMs**<br/>
-<img src="https://img.shields.io/badge/Agentic_AI-1A1818?style=flat-square" alt="Agentic AI"/>
-<img src="https://img.shields.io/badge/RAG-1A1818?style=flat-square" alt="RAG"/>
-<img src="https://img.shields.io/badge/LLMs-1A1818?style=flat-square" alt="LLMs"/>
-<img src="https://img.shields.io/badge/LLMOps-1A1818?style=flat-square" alt="LLMOps"/>
-<img src="https://img.shields.io/badge/Fine--tuning-1A1818?style=flat-square" alt="Fine-tuning"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph"/>
-<img src="https://img.shields.io/badge/Claude_Agent_SDK-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Agent SDK"/>
-<img src="https://img.shields.io/badge/MCP-1A1818?style=flat-square" alt="MCP"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-
-**Machine learning**<br/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
-<img src="https://img.shields.io/badge/XGBoost-1A1818?style=flat-square" alt="XGBoost"/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras"/>
-<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
-
-**Engineering**<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
-<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
-<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/>
-<img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL"/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white" alt="Blender"/>
-<img src="https://img.shields.io/badge/Higgsfield-1A1818?style=flat-square" alt="Higgsfield"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=flat-square" alt="Excel"/>
-
-## 🗂️ More projects
-
-| Project | What it does |
-|:--|:--|
-| [Image Caption Generator](https://github.com/Guru1315/AI_Image_Caption_Generator) | Upload an image, get a caption and detected objects (BLIP, DETR) |
-| [Resume Screening System](https://github.com/Guru1315/AI_Resume_screening_system) | Ranks résumés against a job description with skill matching (BERT, TF-IDF) |
-| [Saveetha Foodie Bot](https://github.com/Guru1315/AI-Chatbot_Saveetha_Foodie_bot) | Campus chatbot for food spots, prices and places |
-| [Matchday Arena](https://github.com/Guru1315/Arena-Match-Booking-Site) | 3D stadium seat booking in the browser (Three.js, WebGL) |
-
-## 📫 Let's talk
-
-I'm open to **AI engineering and ML engineering** roles, internships and collaborations.
-[LinkedIn](https://www.linkedin.com/in/guru-charan-m-436b26435) · [gurumurugan291@gmail.com](mailto:gurumurugan291@gmail.com)
+- 🎓 I'm studying **B.Tech CSE (AI)** at **Saveetha University (SIMATS)** in Chennai.
+- 🧪 I was an **AI intern at Incode Vision** in September and October 2026, working with Gemini models, chatbots and prompt engineering.
+- 🌐 I'm a member of **Google Developers Group On Campus** at SIMATS.
+- 🎨 I also design. If I build an AI, I want it to look as good as it works.
+- 🏏 I've batted since 2012. Cricket taught me to stay calm under pressure.
+- 📫 I'm open to **AI and ML engineering** roles, internships and collaborations. Find me on [LinkedIn](https://www.linkedin.com/in/guru-charan-m-436b26435) or at [gurumurugan291@gmail.com](mailto:gurumurugan291@gmail.com).
 
 <div align="center">
 <br/>
