@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/3d/hero.webp" width="100%" alt="Guru Charan in big 3D letters. Five coloured doors open and close behind them, and a small white robot waves."/>
+<img src="assets/3d/hero.webp" width="100%" alt="Guru Charan glows as an orange and cyan neon sign on a brick wall, and a small white robot types at a desk below it."/>
 
 ### AI engineer · ML engineer · 3D web builder
 
