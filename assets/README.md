@@ -14,5 +14,5 @@ The 3D scenes were made in Blender. The robot and the door colours come from gur
 
 ## Related folders
 
-- `../profile-3d-contrib/` holds the 3D contribution graphs generated daily by the *GitHub-Profile-3D-Contrib* workflow. The README shows `profile-season-animate.svg` in light mode and `profile-night-rainbow.svg` in dark mode.
+- `../profile-3d-contrib/` holds the 3D contribution graphs generated daily by the *GitHub-Profile-3D-Contrib* workflow. The README no longer shows them.
 - The *Generate Snake* workflow publishes a snake animation to the `output` branch. The README doesn't show it.

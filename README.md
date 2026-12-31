@@ -121,13 +121,6 @@ Concept sites I designed and built. Tap a laptop to open one.
 - **Web and 3D:** HTML, JavaScript, TypeScript, React, Next.js, Node.js, Three.js, GSAP, Tailwind CSS, Blender, Higgsfield
 - **Backend and more:** FastAPI, Supabase, PostgreSQL, MongoDB, SQL, Docker, Kubernetes, n8n, Flowise, C++, Rust, Git, Excel
 
-## 📈 My year on GitHub, in 3D
-
-<p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg"/>
-  <img src="profile-3d-contrib/profile-season-animate.svg" width="100%" alt="A 3D chart of Guru's GitHub contributions over the past year, updated daily"/>
-</picture></p>
-
 ## 👋 About me
 
 <p><img src="assets/3d/about.webp" width="100%" alt="The robot in a graduation cap bats a cricket ball past a desk with books, a laptop and a cup of coffee"/></p>
