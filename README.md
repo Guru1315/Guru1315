@@ -123,8 +123,6 @@ Concept sites I designed and built. Tap a laptop to open one.
 
 ## 👋 About me
 
-<p><img src="assets/3d/about.webp" width="100%" alt="The robot in a graduation cap bats a cricket ball past a desk with books, a laptop and a cup of coffee"/></p>
-
 - 🎓 I'm studying **B.Tech CSE (AI)** at **Saveetha University (SIMATS)** in Chennai.
 - 🧪 I was an **AI intern at Incode Vision** in September and October 2026, working with Gemini models, chatbots and prompt engineering.
 - 🌐 I'm a member of **Google Developers Group On Campus** at SIMATS.
